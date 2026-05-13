@@ -82,10 +82,10 @@ wine-quality-pred/
 ## Installation
 
 1. Clone the repository
-git clone https://github.com/omar2301433/wine-quality-pred.git
+git clone https://github.com/omar2301433/wine_quality_prediction.git
 
 3. Navigate to project folder
-cd wine-quality-pred
+cd wine_quality_prediction
 
 5. Create Virtual Environment (Optional)
 
